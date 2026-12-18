@@ -1,7 +1,7 @@
 {
   "name": "turnstilebored",
   "version": "1.0.0",
-  "author": "Bulletinbored contributors",
+  "author": "bulletinbored contributors",
   "description": "Cloudflare Turnstile protection for login and registration forms.",
   "bootstrap": "turnstilebored.php",
   "license": "0BSD",

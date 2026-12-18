@@ -1,6 +1,6 @@
 # turnstilebored
 
-Bulletinbored plugin that protects login and registration forms with Cloudflare Turnstile.
+bulletinbored plugin that protects login and registration forms with Cloudflare Turnstile.
 
 ## Setup
 

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: turnstilebored
  * Version: 1.0.0
- * Author: Bulletinbored contributors
+ * Author: bulletinbored contributors
  * Description: Cloudflare Turnstile protection for login and registration forms.
  * License: 0BSD
  */
