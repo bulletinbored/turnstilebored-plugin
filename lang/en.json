@@ -1,0 +1,15 @@
+{
+  "sidebar_label": "Turnstile",
+  "page_subtitle": "Protect login and registration with Cloudflare Turnstile.",
+  "active": "Enable Turnstile protection",
+  "protect_login": "Protect login form",
+  "protect_register": "Protect registration form",
+  "site_key": "Turnstile Site Key",
+  "secret_key": "Turnstile Secret Key",
+  "keys_hint": "Create a free Turnstile widget in the Cloudflare dashboard and paste the Site Key and Secret Key here. Protection activates only when both keys are set.",
+  "not_configured_warning": "Keys are missing: Turnstile is not active yet.",
+  "saved": "Settings saved.",
+  "error_csrf": "Invalid CSRF token. Reload the page and try again.",
+  "verify_missing": "Please complete the Turnstile verification.",
+  "verify_failed": "Turnstile verification failed. Please try again."
+}

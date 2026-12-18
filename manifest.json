@@ -1,0 +1,16 @@
+{
+  "name": "turnstilebored",
+  "version": "1.0.0",
+  "author": "Bulletinbored contributors",
+  "description": "Cloudflare Turnstile protection for login and registration forms.",
+  "bootstrap": "turnstilebored.php",
+  "license": "0BSD",
+  "files": [
+    "manifest.json",
+    "turnstilebored.php",
+    "lang/en.json",
+    "lang/it.json",
+    "README.md",
+    "LICENSE"
+  ]
+}

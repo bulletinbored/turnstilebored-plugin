@@ -1,0 +1,15 @@
+{
+  "sidebar_label": "Turnstile",
+  "page_subtitle": "Proteggi login e registrazione con Cloudflare Turnstile.",
+  "active": "Attiva la protezione Turnstile",
+  "protect_login": "Proteggi il modulo di login",
+  "protect_register": "Proteggi il modulo di registrazione",
+  "site_key": "Chiave sito Turnstile",
+  "secret_key": "Chiave segreta Turnstile",
+  "keys_hint": "Crea un widget Turnstile gratuito nella dashboard di Cloudflare e incolla qui Site Key e Secret Key. La protezione si attiva solo quando entrambe le chiavi sono impostate.",
+  "not_configured_warning": "Chiavi mancanti: Turnstile non è ancora attivo.",
+  "saved": "Impostazioni salvate.",
+  "error_csrf": "Token CSRF non valido. Ricarica la pagina e riprova.",
+  "verify_missing": "Completa la verifica Turnstile.",
+  "verify_failed": "Verifica Turnstile non riuscita. Riprova."
+}
